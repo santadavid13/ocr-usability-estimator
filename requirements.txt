@@ -1,0 +1,14 @@
+jupyterlab
+datasets
+huggingface_hub
+pytesseract
+opencv-python-headless
+albumentations
+rapidfuzz
+pandas
+numpy
+scikit-learn
+lightgbm
+matplotlib
+seaborn
+tqdm

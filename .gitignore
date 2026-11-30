@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data & artifacts
+data/
+*.zip
+*.tar.gz
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.pt
+*.pth
